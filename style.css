@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+   font-family: "Libertinus Sans", sans-serif;
+     /* .libertinus-sans-regular-italic {
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 400;
+  font-style: italic; */
+}
+
+
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    z-index: 0;
+    top: 0;
+    width: 100%;
+    position: fixed;
+    padding: 8px 20px;
+}
+
+.car3{
+ background-image: url("./tesla images/images/model-3.jpg");
+ 
+ 
+}
+/* .car3{
+    background-image: url("./tesla\ images/url");
+} */
+.carY{
+    background-image: url("./tesla images/images/model-y.jpg");
+}
+.carS{
+    background-image: url("./tesla images/images/model-s.jpg");
+}
+.carX{
+    background-image: url("./tesla images/images/model-x.jpg");
+}
+.panels{
+    background-image: url("./tesla images/images/solar-panel.jpg");
+}
+.Roof{
+    background-image: url("./tesla images/images/solar-roof.jpg");
+}
+.Accessories{
+    background-image: url("./tesla images/images/accessories.jpg");
+}
+
+.headbar ul,
+.right_bar ul {
+display: flex;
+align-items: center;
+justify-content: center;
+list-style: none;
+gap: 18px;
+}
+.headbar ul li a{
+    color: black;
+    text-decoration: none;
+    /* list-style: none; */
+    
+}
+.right_bar ul li a{
+    color: black;
+    text-decoration: none;
+}
+.section{
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-attachment: scroll;
+    background-position: center;
+}
+
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 17rem;
+    gap: 15px; */
+
+.top{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 5rem;
+    flex-direction: column;
+    gap: 12px;
+}
+.bottom{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 23rem;
+    gap: 10px;
+}
+.top h2{
+    font-size: 35px;
+    font-weight: bold;
+    display: flex;
+    /* padding-top: 3rem; */
+    /* padding-left: ; */
+    
+    /* align-items: center;
+    justify-content: center; */
+
+}
+.top p{
+    font-size: 15px;
+    font-weight: bold;
+    /* padding-top: 1rem; */
+    /* padding-right: 10rem; */
+}
+.button{
+    border-radius: 3rem;
+    border: none;
+    padding: 0.5rem 2.5rem;
+}
+.orderbutton{
+    background-color: rgb(59,58, 58);
+    color: white;
+}
+.inventorybutton{
+    background-color: white;
+    color: rgb(59, 58, 58);
+}
